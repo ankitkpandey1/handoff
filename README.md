@@ -1,4 +1,4 @@
-# handoff
+# handoff: session memory for Claude Code across context compaction
 
 [![CI](https://github.com/ankitkpandey1/handoff/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ankitkpandey1/handoff/actions/workflows/ci.yml)
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
