@@ -1,0 +1,24 @@
+{
+  "name": "handoff",
+  "owner": {
+    "name": "Ankit Kumar Pandey"
+  },
+  "plugins": [
+    {
+      "name": "handoff",
+      "version": "0.3.2",
+      "source": "./",
+      "description": "Handoff records for Claude Code: saves asks, decisions and task state before context compaction and at session end, and restores them afterwards.",
+      "keywords": [
+        "claude-code",
+        "context-compaction",
+        "handoff",
+        "session-memory",
+        "hooks"
+      ]
+    }
+  ],
+  "metadata": {
+    "description": "Claude Code plugin for context compaction and session memory: handoff records of your asks, decisions and task state."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "handoff",
+  "version": "0.3.2",
+  "license": "Apache-2.0",
+  "description": "Claude Code plugin for context compaction: saves your asks verbatim, decisions, task matrix, deadlines and alignment as a handoff record, and restores it after compaction, on resume and at session start.",
+  "homepage": "https://github.com/ankitkpandey1/handoff",
+  "author": {
+    "name": "Ankit Kumar Pandey"
+  },
+  "keywords": [
+    "claude-code",
+    "plugin",
+    "context-compaction",
+    "compaction",
+    "handoff",
+    "session-memory",
+    "context",
+    "hooks",
+    "alignment",
+    "ai-agents"
+  ]
+}

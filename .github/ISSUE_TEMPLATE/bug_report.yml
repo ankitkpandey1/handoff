@@ -1,0 +1,52 @@
+name: Bug report
+description: Something does not work as documented
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use made-up data. Records and `handoff.log` can contain what you typed to Claude, so check them for secrets before pasting.
+        Security problems: use the Security tab (see SECURITY.md), not this form.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, what you got.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options:
+        - PreCompact (before compaction)
+        - PostCompact (after compaction)
+        - SessionStart (injection)
+        - SessionEnd (end-of-session update)
+        - /handoff skill
+        - CLI (python3 -m handoff)
+        - Install or plugin manifest
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log lines
+      description: Relevant lines from `${HANDOFF_ROOT:-~/.claude/handoff}/handoff.log`, and `sessions/<session-id>.end-failed` if it exists.
+      render: text
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: "handoff version, `claude --version`, `python3 --version`"
+      placeholder: "handoff 0.2.0, Claude Code 2.1.348, Python 3.12.3"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS
+      placeholder: "Ubuntu 24.04 / macOS 15"
+    validations:
+      required: true
